@@ -1,0 +1,112 @@
+/* =========================================================
+   site.css — the Oto Space design (from the Cargo site's
+   custom CSS and text styles; fonts mapped to Inter)
+   ========================================================= */
+
+/* 全站链接：黑色，hover 变灰 */
+a[href] {
+  color: #000000 !important;
+  transition: color 0.2s ease;
+}
+a[href]:hover {
+  color: #808080 !important;
+}
+
+a:active,
+.linked:active,
+.zoomable .media-frame:active {
+	opacity: 0.7;
+}
+
+.page a.active { color: #ff0000; }
+
+sub { position: relative; vertical-align: baseline; top: 0.3em; }
+sup { position: relative; vertical-align: baseline; top: -0.4em; }
+
+hr {
+	background: rgba(0, 0, 0, 0.6);
+	border: 0;
+	height: 1px;
+	display: block;
+	margin-top: 0.4rem;
+	margin-bottom: 0.5rem;
+}
+
+bodycopy {
+	font-size: 1.2rem;
+	font-weight: 400;
+	color: rgba(0, 0, 0, 0.85);
+	font-family: var(--font-diatype);
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0em;
+	display: block;
+}
+bodycopy a {
+	color: rgba(0, 0, 0, 0.85);
+	text-decoration: underline;
+}
+
+.caption {
+	font-size: 1.1rem;
+	font-weight: 350;
+	color: rgba(0, 0, 0, 0.85);
+	font-family: var(--font-repro);
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0;
+	display: block;
+}
+.caption a {
+	text-decoration: none;
+	color: rgba(0, 0, 0, 0.85);
+}
+a.caption { text-decoration: none; color: rgba(0, 0, 0, 0.85); }
+
+media-item .caption { margin-top: .5em; }
+gallery-justify .caption { margin-bottom: 2em; }
+
+/* 导航文字 (Overlay text 793258 大) */
+.overlay-text-793258 {
+	font-size: 1.50rem;
+	font-weight: 500;
+	color: rgba(0, 0, 0, 0.75);
+	font-family: var(--font-repro);
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0;
+	display: block;
+	font-variant-numeric: oldstyle-nums;
+}
+.overlay-text-793258 a,
+a.overlay-text-793258 {
+	color: rgba(0, 0, 0, 0.75);
+	text-decoration: none;
+}
+
+/* Overlay text 793258 小 */
+.overlay-text-793258-copy {
+	font-size: 1.25rem;
+	font-weight: 400;
+	color: rgba(255, 255, 255, 0.75);
+	font-family: "Times New Roman", Georgia, serif;
+	font-style: normal;
+	line-height: 1.2;
+	display: block;
+	font-variant-numeric: oldstyle-nums;
+}
+
+/* Overlay text 793258 黑 */
+.overlay-text-793258-copy-1 {
+	font-size: 1.30rem;
+	font-weight: 400;
+	color: #000000;
+	font-family: var(--font-repro);
+	font-style: normal;
+	line-height: 1.2;
+	letter-spacing: 0;
+	display: block;
+	font-variant-numeric: oldstyle-nums;
+}
+.overlay-text-793258-copy-1 a,
+a.overlay-text-793258-copy-1 { color: rgb(0, 0, 0); text-decoration: none; }

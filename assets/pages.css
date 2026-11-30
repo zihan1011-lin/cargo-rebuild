@@ -1,0 +1,132 @@
+/* ---- per-page styles (copied from each Cargo page's local CSS) ---- */
+
+/* Top Nav */
+[id="U0582956901"] .page-content {
+	padding: 2rem;
+	text-align: left;
+	box-shadow: 0rem 0rem 0rem 0rem #ffffff inset;
+}
+[id="U0582956901"].page {
+	justify-content: center;
+}
+
+/* Desktop Home */
+[id="T3057851291"].page {
+	justify-content: center;
+	min-height: var(--viewport-height);
+}
+[id="T3057851291"] .page-content {
+	width: 100%;
+	align-items: flex-end;
+	padding: 2rem;
+}
+[id="T3057851291"] .page-layout {
+	--page-layout-mix: normal;
+	padding: 0.0rem;
+	align-items: flex-end;
+}
+
+/* Menu Overlay */
+[id="I1440537129"].page {
+	min-height: var(--viewport-height);
+	--page-backdrop-filter: blur(0.16rem);
+}
+[id="I1440537129"] .page-content {
+	padding: 3.6rem;
+	text-align: left;
+	background-color: rgba(224, 220, 213, 0.5);
+	align-items: center;
+	height: auto;
+}
+[id="I1440537129"] .page-layout {
+	max-width: 35%;
+	padding: 1.6rem;
+	--page-layout-mix: normal;
+	align-items: center;
+}
+
+/* About */
+[id="B3857979630"] .page-layout { max-width: 98%; }
+[id="B3857979630"].page { justify-content: center; }
+[id="B3857979630"] .page-content { padding: 0rem; }
+
+/* Store Policy */
+[id="N1823741361"] .page-layout { max-width: 98%; }
+[id="N1823741361"] .page-content { padding: 0rem; }
+[id="N1823741361"].page { justify-content: center; }
+
+/* Store Location */
+[id="T1911240664"].page { min-height: var(--viewport-height); }
+[id="T1911240664"] .page-content { align-items: flex-start; }
+
+/* Vintage */
+[id="O1744897589"] media-item {
+  position: relative;
+}
+[id="O1744897589"] media-item .media-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid transparent;
+  pointer-events: none;
+  z-index: 10;
+  transition: border-color 0.2s ease;
+}
+[id="O1744897589"] media-item:hover .media-frame::after {
+  border-color: #000000;
+}
+[id="O1744897589"] .page-content { padding: 0rem; }
+[id="O1744897589"] .page-layout { max-width: 80%; }
+[id="O1744897589"].page { justify-content: center; }
+
+/* Collaboration */
+[id="V0333247324"] .page-layout { max-width: 80%; }
+[id="V0333247324"].page { justify-content: center; }
+[id="V0333247324"] .page-content { padding: 0rem; }
+
+/* Oto Original / Oto Dotto */
+[id="M2864604344"] column-unit:last-child {
+  max-width: 31em;
+}
+@media (min-width: 768px) {
+  [id="M2864604344"] column-unit:last-child {
+    justify-content: flex-start !important;
+    padding-top: calc(58.7rem * 0.382);
+  }
+}
+[id="M2864604344"] column-set {
+  align-items: stretch !important;
+}
+[id="M2864604344"] column-unit:not(:first-child) {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+[id="M2864604344"].page {
+	min-height: var(--viewport-height);
+	justify-content: center;
+}
+[id="M2864604344"] .page-layout { max-width: 85%; }
+[id="M2864604344"] .page-content {
+	padding: 0rem;
+	align-items: flex-start;
+	text-align: center;
+}
+/* fade-up slideshow transition */
+[id="M2864604344"] gallery-slideshow .slide.leaving {
+  transform: translateY(-80px);
+  opacity: 0;
+}
+[id="M2864604344"] gallery-slideshow .slide.entering {
+  transition-delay: 0.4s;
+}
+
+/* Archive: Oto Space & 周震南 */
+[id="D3104596046"] .page-content { padding: 0rem; }
+[id="D3104596046"].page { justify-content: center; }
+[id="D3104596046"] .page-layout { max-width: 80%; }
+
+/* Archive: Oto Space & 热情档案 */
+[id="V0283187074"] .page-content { padding: 0.0rem; }
+[id="V0283187074"] .page-layout { max-width: 80%; }
+[id="V0283187074"].page { justify-content: center; }
