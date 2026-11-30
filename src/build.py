@@ -73,6 +73,8 @@ def rewrite_links(html, prefix):
 
 def page_html(pid, prefix, classes='', extra=''):
     body = rewrite_links(read('pages/%s.html' % pid), prefix)
+    # Cargo stores runs of spaces as " &nbsp; &nbsp;" so they don't collapse
+    body = re.sub(r'(?<=\S) {2,}(?=\S)', lambda m: ' ' + '&nbsp; ' * ((len(m.group(0)) - 1) // 2) + ('&nbsp;' if len(m.group(0)) % 2 == 0 else ''), body)
     return ('<div class="page%s" id="%s">%s<div class="page-layout"><div class="page-content">'
             '<bodycopy>%s</bodycopy></div></div></div>' % (classes, pid, extra, body.strip()))
 
